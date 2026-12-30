@@ -18,8 +18,11 @@ pnpm-debug.log*
 
 # Claude Code working folder — local-only, never published to this public repo
 # (plans, inspiration refs, studio portraits, per-user settings). Kept on disk,
-# untracked. CLAUDE.md (the project constitution) lives at the repo root and stays tracked.
+# untracked.
 .claude/
+
+# Project constitution for Claude Code — local-only, kept on disk, untracked
+CLAUDE.md
 
 # Local site guide (personal documentation, never pushed)
 SITE-GUIDE.md
